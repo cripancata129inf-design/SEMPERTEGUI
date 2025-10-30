@@ -1,0 +1,241 @@
+/* --- Estilos Generales y Reseteo --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif; /* Fuente limpia y moderna */
+    text-align: center;
+    color: #1a1a1a; /* Color de texto general: Negro profundo */
+    font-weight: 500;
+}
+
+body {
+    background-color: #e6e6e6; /* Fondo muy claro, casi blanco */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* --- Contenedor Principal (El Estadio) --- */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background-color: #ffffff; /* Blanco puro predominante */
+    border-radius: 20px; /* Bordes redondeados más sutiles */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05), /* Sombra sutil y elegante */
+                0 0 0 1px rgba(0, 0, 0, 0.02);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+/* --- Estilos de Secciones Principales (Las Gradas/Divisiones) --- */
+.header, .nav, .main, .footer {
+    margin-bottom: 15px;
+    background-color: #ffffff; /* Blanco de fondo */
+    border-radius: 15px; /* Bordes internos */
+    padding: 15px;
+    /* Sin sombra pronunciada para mantener el look minimalista */
+    transition: transform 0.3s ease;
+    border: 1px solid #f0f0f0; /* Borde muy sutil para separación */
+}
+
+.footer {
+    margin-bottom: 0;
+    /* Damos el estilo de la línea de gol */
+    border-top: 5px solid #00aa44; /* Línea verde césped resaltadora */
+}
+
+/* --- HEADER (Marcador) --- */
+.header {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    background-color: #f7f7f7; /* Gris muy claro para el fondo del header */
+}
+
+.logo-login-container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 150px;
+    gap: 10px;
+}
+
+.logo, .login {
+    /* Elementos con borde negro resaltador */
+    border: 2px solid #1a1a1a; 
+    color: #1a1a1a;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700; /* Texto en negrita, como un marcador */
+    transition: all 0.3s ease;
+}
+
+.banner {
+    flex: 2;
+    min-width: 300px;
+    background-color: #f0f0f0; /* Fondo gris claro */
+    border-radius: 10px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    /* Elemento con una sombra sutil de césped */
+    box-shadow: inset 0 0 8px rgba(0, 170, 68, 0.1); 
+    transition: all 0.3s ease;
+}
+
+/* Animaciones al pasar el mouse en header (efecto de botón pulsado/resaltado) */
+.logo:hover, .login:hover {
+    transform: translateY(-2px); /* Ligeramente hacia arriba */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Sombra negra */
+    background-color: #fffde0; /* Tono amarillo sutil al resaltar */
+}
+
+.banner:hover {
+    box-shadow: inset 0 0 10px rgba(0, 170, 68, 0.2), 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- NAV (Tácticas/Menú) --- */
+.nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.link {
+    /* Estilo de resaltador de campo (césped verde) */
+    background-color: #00aa44; /* Verde césped fuerte */
+    border-radius: 8px; 
+    padding: 10px 20px;
+    font-weight: 600;
+    color: #ffffff; /* Texto blanco en el resaltador */
+    cursor: pointer;
+    box-shadow: 0 4px #007733; /* Sombra sólida para dar efecto 3D/de botón */
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.link:hover {
+    background-color: #008833; /* Verde un poco más oscuro */
+    transform: translateY(2px); /* Baja el botón al hacer hover */
+    box-shadow: 0 2px #007733; /* La sombra se achica */
+}
+
+/* --- MAIN (El Campo de Juego) --- */
+.main {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    background-color: #ffffff;
+}
+
+.aside, .article {
+    border-radius: 10px;
+    padding: 20px;
+    min-height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 500;
+    border: 1px dashed #cccccc; /* Línea de campo segmentada */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: #fcfcfc;
+}
+
+.aside {
+    flex: 1;
+    min-width: 180px;
+    color: #555555;
+    background-color: #f7f7f7; /* Tono grisáceo para diferenciar */
+}
+
+.article {
+    flex: 2;
+    min-width: 300px;
+    /* Elemento central del campo, con colores de cancha */
+    background-color: #ebf5ee; /* Verde muy pálido para el fondo del artículo */
+    color: #333;
+}
+
+/* Animaciones al pasar el mouse en main (efecto de foco) */
+.aside:hover, .article:hover {
+    transform: scale(1.01); /* Se expande ligeramente */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); /* Resaltador negro sutil */
+    border: 1px solid #1a1a1a; /* Borde negro sólido de foco */
+}
+
+/* --- FOOTER (Línea de Gol) --- */
+.footer {
+    background-color: #1a1a1a; /* Fondo negro resaltador */
+    color: #ffffff; /* Texto blanco */
+    border-radius: 15px;
+    padding: 15px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.footer * {
+    color: #ffffff; /* Asegura que el texto sea blanco */
+}
+
+/* --- Media Queries para Responsividad --- */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header, .nav, .main, .footer {
+        margin-bottom: 10px;
+        padding: 12px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo-login-container, .banner {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .link {
+        width: 100%;
+    }
+
+    .main {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .aside, .article {
+        width: 100%;
+        min-width: auto;
+        min-height: 150px;
+    }
+}
+/* --- Añade esto al final de tu styles.css --- */
+.banner-img {
+    width: 100%; /* La imagen ocupa el 100% del ancho del contenedor .banner */
+    height: 100%; /* La imagen ocupa el 100% de la altura del contenedor .banner */
+    object-fit: cover; /* Asegura que la imagen cubra todo el espacio sin distorsionarse, recortando si es necesario */
+    border-radius: 8px; /* Opcional: para que la imagen también tenga bordes redondeados */
+}

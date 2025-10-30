@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación de Diseño</title>
+    <link rel="stylesheet" href="03maquetacion.css"> 
+</head>
+<body>
+    <div class="container">
+        
+        <header class="header">
+            <div class="logo-login-container">
+                <div class="logo"><img src="img/cr7Logo.jpg" alt=""></div>
+                <div class="login">
+                    <form action="/login" method="POST">
+                        <label for="username">Usuario</label>
+                        <input type="text" id="username" placeholder="Usuario" required>
+
+                        <label for="password">Contraseña</label>
+                        <input type="password" id="password" placeholder="Contraseña" required>
+
+                        <button type="submit">Entrar</button>
+                    </form>
+                </div>
+            </div>
+            <div class="banner">
+                <img src="img/bannerCR7.jpg" alt="Imagen de banner de fútbol" class="banner-img">
+            </div>
+        </header>
+
+        <nav class="nav">
+            <div class="link"><a href="pag01.html">PROXIMOS</a></div>
+            <div class="link"><a href="pag02.html">FIXTURE</a></div>
+            <div class="link"><a href="pag03.html">HISTORIA</a></div>
+            <div class="link"><a href="pag04.html">CR7 EVENTOS<</a></div>
+            <div class="link"><a href="pag05.html">ARTICULOS</a></div>
+        </nav>
+
+        <main class="main">
+            <aside class="aside left">
+                <iframe 
+                    src="video/cr7Vert.mp4" autoplay muted loop
+                    width="180"  height="350" frameborder="0" 
+                    allowfullscreen>
+                </iframe>
+            </aside>
+            <article class="article">
+                <p>CR7, cuyo nombre completo es Cristiano Ronaldo dos Santos Aveiro, es un futbolista profesional portugués, reconocido mundialmente como uno de los mejores jugadores de fútbol de todos los tiempos. Juega como delantero y es conocido por su impresionante récord goleador, su ambición y su gran éxito en múltiples clubes de élite y en la selección portuguesa. </p>
+            </article>
+            <aside class="aside right">
+                <iframe 
+                    src="video/cr7Vert2.mp4" autoplay muted loop
+                    width="180"  height="350" frameborder="0" 
+                    allowfullscreen>
+                </iframe>
+            </aside>
+        </main>
+
+        <footer class="footer">
+            CR7.com @copyright todos los derechos reservados 2025
+        </footer>
+
+    </div>
+</body>
+</html>
